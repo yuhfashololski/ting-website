@@ -23,17 +23,20 @@
 </nav>
 <main class="wrap"><article class="doc">
 <h1>Privacy Policy</h1>
-<p><strong>Last updated: 29 December 2026</strong></p>
+<p><strong>Last updated: 31 December 2026</strong></p>
 <h2>Summary</h2>
-<p>Ting has no advertising. An account is optional. If you create one, we keep
-your name, your email address and your learning progress so that your
-progress survives a new phone. Ting also sends usage statistics — which
-screens and clips people use — so we can see what helps people learn; you
-can turn this off in Profile.</p>
-<p>Four services are involved, each described below: <strong>Supabase</strong>, which runs
+<p>Ting shows no advertising. You can set Ting up and try your first clips
+without an account. When you start a plan, Ting asks you to create one, and we
+keep your name, your email address and your learning progress so that your
+progress survives a new phone. Ting also sends usage statistics (which screens
+and clips people use, and how questions are answered) so we can see what helps
+people learn. You can turn this off in Settings. If you say a line out loud,
+your voice stays on your phone.</p>
+<p>These services are involved, each described below: <strong>Supabase</strong>, which runs
 accounts and serves the lesson list; <strong>PostHog</strong>, which receives the usage
-statistics; <strong>YouTube</strong>, which plays the videos; and, if you choose them,
-<strong>Apple</strong> or <strong>Google</strong> for signing in.</p>
+statistics; <strong>YouTube</strong>, which plays the videos; <strong>RevenueCat</strong>, which keeps
+track of subscriptions; <strong>Resend</strong>, which sends our emails; and, if you choose
+them, <strong>Apple</strong> or <strong>Google</strong> for signing in.</p>
 <h2>If you create an account</h2>
 <p>We collect:</p>
 <ul>
@@ -42,9 +45,11 @@ statistics; <strong>YouTube</strong>, which plays the videos; and, if you choose
 <li><strong>Your email address</strong> — to sign you in. With Sign in with Apple you may
   choose to hide it, in which case we receive a private relay address.</li>
 <li><strong>Your learning progress</strong> — the words you have met and how well you know
-  each one, your saved flashcards, which clips you have watched, and your
-  onboarding answers (why you are learning, your level, your daily goal,
-  your reminder time, your streak goal and where you heard about Ting).</li>
+  each one, your saved flashcards and lines, which clips you have watched,
+  the videos and channels you have hidden, your minutes and words by day, how
+  you did in Talk, and your onboarding answers (why you are learning, your
+  level, your daily goal, your reminder time, your streak goal and where you
+  heard about Ting).</li>
 </ul>
 <p>This is used only to run your account and restore your progress on another
 device. It is stored with <strong>Supabase</strong> (our database provider), is readable
@@ -52,10 +57,21 @@ only by you when signed in, and is never sold, shared with advertisers, or
 used to track you.</p>
 <p>Your password, if you use one, is stored by Supabase as a salted hash; we
 never see it. Your sign-in session is kept in your iPhone's Keychain.</p>
+<h3>Emails from us</h3>
+<p>We email you about your account (such as a password reset) and, around a free
+trial or subscription, a few short messages: a welcome, a reminder before the
+trial ends if you have Ting's notifications off, a note if you haven't been
+back, a thank you, and a question about what went wrong if you cancel. For
+these we keep when your trial ends, its price, your time zone, and whether
+notifications are on. They are sent through <strong>Resend</strong>, which receives your
+email address and the message
+(<a href="https://resend.com/legal/privacy-policy">Resend Privacy Policy</a>).</p>
 <h3>Deleting your account</h3>
-<p>Profile → <strong>Delete account</strong> deletes your account and all progress stored
-with it from our servers, immediately. Progress on your phone stays until you
-delete the app.</p>
+<p>Profile → Settings → <strong>Delete account</strong> deletes your account and all progress
+stored with it from our servers, immediately. Progress on your phone stays
+until you delete the app. Usage statistics, subscription records, your
+invite code and any feedback you sent when cancelling are kept separately: email us from the
+address below to have them deleted too.</p>
 <h3>The feedback board</h3>
 <p>With an account you can post suggestions and bug reports on the feedback
 board (Profile → Feedback Board), vote and comment. What you post, your votes
@@ -64,13 +80,19 @@ shown as "User", can be read by anyone using Ting; your name and email are never
 can delete your own posts and comments at any time, and deleting your account
 deletes all of them. Reports you make go only to Ting. Posts that break the
 board's rules are removed.</p>
+<h3>Inviting a friend</h3>
+<p>If you invite a friend, we store an invite code with your first name or the
+name you chose in Profile, and your subscription ID, with Supabase. Anyone who
+opens your link can see that name. We record when a friend joins, starts a
+trial or pays, so you both get your reward.</p>
 <h2>If you join the launch list</h2>
 <p>If you leave your email on tingpanda.com to hear when Ting launches, we
 store that address with <strong>Supabase</strong> and use it only to tell you about
 Ting's launch. It is never sold or shared. To be removed, email us from the
 address below.</p>
 <h2>If you don't create an account</h2>
-<p>No name or email is collected. Your progress is saved on your device only,
+<p>No name or email is sent to us. If you tell Ting your name while setting up, it
+stays on your phone. Your progress is saved on your device only,
 using Apple's standard on-device storage, and deleting the app removes it.</p>
 <h2>Usage statistics</h2>
 <p>To learn which parts of Ting work, the app sends <strong>PostHog</strong> (our analytics
@@ -81,32 +103,75 @@ for how long, which words were looked up, flashcard reviews, and your
 streak. Each record carries the app version, iOS version and a random ID
 created on your phone. If you are signed in, that ID is your account ID, so
 we can tell that two phones belong to one learner.</p>
-<p>When a video will not start, the app also records why: whether the phone was
+<p><strong>Answers.</strong> For each question you answer, the app records which question it
+was, what you picked, whether it was right and how long it took. If you swipe
+past a question, it records that you did.</p>
+<p><strong>Swipes.</strong> For each clip, the app records whether you watched it or swiped
+past. It also records up to 20 swipes a day that did nothing: which screen, and
+where the swipe began, its direction and its speed. This shows us where people
+expect something to happen.</p>
+<p><strong>Videos that will not play.</strong> The app records why: whether the phone was
 offline, on Wi-Fi or on mobile data, whether a VPN seemed to be on, whether
-Low Power Mode was on, how long it waited, and any error from YouTube. It does
-not record the name of your network or VPN, or which video it was.</p>
+Low Power Mode was on, how long it waited, and any error from YouTube. If
+YouTube refuses a video, or a clip never starts, it records which one. It does
+not record the name of your network or VPN.</p>
+<p><strong>What you choose to send.</strong> If you report a clip or a line, ask for a video,
+or tell us why you cancelled, what you chose or wrote is sent to us the same
+way. Reports about a clip or a line are sent even if usage statistics are
+turned off, because you asked us to look.</p>
 <p>The app also records <strong>session replays</strong> through PostHog: a series of
-screenshots of Ting's own screens while you use it, so we can see where the
-app is confusing or broken. Text you type (such as your email address or
-password) is hidden in them, and network traffic is not recorded.</p>
+screenshots of Ting's own screens and where you touch them, so we can see where
+the app is confusing or broken. They are set to hide text, including anything you
+type (such as your email address or password). They have no sound, and network
+traffic is not recorded.</p>
 <p>PostHog also receives your internet (IP) address, as any online service does,
 and works out your approximate location from it, such as your country and
 city. Ting never asks for or uses your phone's precise location.</p>
-<p>These records contain no name, email address, contacts or advertising
-identifier. They are used
-only to improve Ting, never for advertising, and are not sold or shared.</p>
-<p>To stop them, turn off <strong>Profile → Share usage statistics</strong>. To have the
-statistics linked to you deleted, email us from the address below.</p>
+<p>We don't put your name, email address, contacts or any advertising identifier
+in these records. They are used only to improve Ting, never for advertising,
+and are not sold or shared.</p>
+<p>To stop them, turn off <strong>Profile → Settings → Share usage statistics</strong>. Ting
+still asks PostHog, with its random ID, which features are switched on. To have
+the statistics linked to you deleted, email us from the address below.</p>
 <p>PostHog's handling of data is governed by the
 <a href="https://posthog.com/privacy">PostHog Privacy Policy</a>.</p>
 <h2>What the app stores on your device</h2>
 <ul>
 <li>Words you have met and saved, and their review history</li>
 <li>Your onboarding answers and daily goal</li>
-<li>Your study streak and activity</li>
+<li>Your study streak and activity, and the history of your answers</li>
+<li>Words from a list you brought in that are still waiting their turn</li>
 <li>A cached copy of the lesson list</li>
 <li>If signed in, your sign-in session (in the Keychain)</li>
+<li>A note that Ting has been set up on this phone (in the Keychain, so it stays
+  if you delete the app)</li>
 </ul>
+<h2>Saying a line</h2>
+<p>If you tap the microphone on a line, Ting records you saying it and your phone
+checks which words it understood, using Apple's speech recognition on the
+phone itself. The recording is never sent to us, to Apple or to anyone else. If
+your phone can't check Chinese by itself, nothing is sent instead: you hear
+yourself back and compare.</p>
+<p>There is only ever one recording, in the phone's temporary storage. Your next
+try replaces it, and closing the page deletes it. Our usage statistics record
+which clip or video the line was from, how many tries you made, and whether
+all, some or none of the words came through. They never record what you said.</p>
+<p>The microphone is only on while you are saying the line. Ting asks before using
+it the first time, and you can turn it off in your phone's Settings.</p>
+<h2>Bringing your own words</h2>
+<p>You can bring in a word list or an Anki deck. The file is read on your phone
+and is never sent to us. The words you keep become saved words in Ting, so if
+you have an account they are stored with your progress like any other. New
+words are added a few a day; the ones still waiting stay on your phone only.
+Our usage statistics record the kind of file and how many words were found and
+added, not the words.</p>
+<h2>XP and friends</h2>
+<p>XP, the friends page and the Chinese New Year event are not in the App Store
+version of Ting yet. In TestFlight test versions, XP and New Year days are kept
+with your learning progress, and the friends page is not connected to our
+servers: no nickname, friend or score is sent to anyone. Before friends are
+switched on, this page will say what is shared and with whom, and joining will
+be your choice.</p>
 <h2>Lesson content</h2>
 <p>The list of lessons is fetched from our database on <strong>Supabase</strong> when the app
 opens. That request carries no information about you. Supabase receives the IP
@@ -135,9 +200,17 @@ is sent to a server to deliver them.</p>
 <p>Pronunciation audio is generated on your device by Apple's speech synthesis.</p>
 <h2>Subscriptions</h2>
 <p>Ting Pro is bought through the App Store. Apple handles the payment; we never
-see your card or payment details. The app checks with the App Store, on your
-phone, whether you have an active subscription, and records in the usage
-statistics which plan was chosen and when a trial or subscription started.</p>
+see your card or payment details.</p>
+<p><strong>RevenueCat</strong> keeps track of whether you have an active subscription. It
+receives your purchases of Ting Pro, an ID for you (your account ID once you
+sign in) and your email address if you have an account, so that your plan works
+on a new phone and we can help if something goes wrong. It also receives a
+token from Apple that says whether you installed Ting from one of our adverts
+on the App Store, and which one. This does not follow you in other apps or on
+websites. RevenueCat's handling of data is governed by the
+<a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+<p>The usage statistics record which plan was chosen and when a trial or
+subscription started.</p>
 <h2>Tracking</h2>
 <p>We do not track you across apps or websites, and we do not share data with
 data brokers or advertisers.</p>

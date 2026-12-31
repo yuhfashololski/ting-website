@@ -1,0 +1,6 @@
+# Everyone may read this site, search engines and AI assistants included
+# (OAI-SearchBot, GPTBot, ChatGPT-User, Claude-SearchBot, Claude-User, ClaudeBot).
+User-agent: *
+Allow: /
+
+Sitemap: https://tingpanda.com/sitemap.xml

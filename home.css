@@ -40,6 +40,7 @@ nav.top .links a:hover { color: var(--coral); }
 nav.top .cta { justify-self: end; }
 
 /* Store badge / waitlist button */
+.store { display: inline-block; }
 .store img { height: 40px; width: auto; }
 .store.big img { height: 52px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--coral); color: #fff; text-decoration: none; border: 0; cursor: pointer;
@@ -50,6 +51,7 @@ nav.top .cta { justify-self: end; }
 .btn:disabled { opacity: .6; cursor: default; }
 
 /* Hero */
+.hero { overflow: hidden; }
 .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 40px; min-height: calc(100vh - 68px); padding: 40px 0 56px; }
 .hero h1 { font-size: clamp(48px, 7vw, 84px); line-height: 1.04; margin: 0 0 22px; letter-spacing: -1.5px; font-weight: 800; }
 .hero h1 .flag { font-size: .7em; vertical-align: .15em; }
@@ -243,3 +245,13 @@ footer a:hover { color: var(--coral); }
   .phone { transform: scale(.9); margin: -30px 0; }
   .store img { height: 34px; }
 }
+
+/* Guides */
+.guides { max-width: 760px; margin: 0 auto; padding: 0 0 80px; }
+.guides h2 { text-align: center; font-size: 30px; margin: 0 0 14px; }
+.guides ul { list-style: none; margin: 0; padding: 0; }
+.guides li { border-bottom: 1px solid var(--line); }
+.guides a { display: block; padding: 16px 4px; text-decoration: none; }
+.guides b { display: block; font-weight: 700; }
+.guides a:hover b { color: var(--coral); }
+.guides span { color: var(--ink-2); font-size: 15px; }
